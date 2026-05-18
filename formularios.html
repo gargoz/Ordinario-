@@ -1,0 +1,173 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Documento sin título</title>
+<!-- Bootstrap 4.0 CSS -->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+</head>
+
+<body>
+<div class="container">
+  <div class="row bg-secondary">
+    <div class="col sm-6">
+    <form action="">
+      <div class="form-group">
+        <label for="">Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre aquí" class="form-control">
+      </div>
+      <div class="form-group">
+        <label for="">Correo</label>
+        <input type="mail" placeholder="Escribe tu mail aquí" class="form-control">
+      </div>
+		<div class="form-group">
+      <button type="submit" class="btn btn-warning"> Enviar</button>
+			  <button type="reset" class="btn btn-danger"> Reset</button>
+			</div>
+      </div>
+    </form>
+  </div>
+</div>
+	<hr>
+	 <!--SEGUNDO FORMULARIO-->
+	<div class="container">
+  <div class="row">
+    <div class="col sm-6">
+    <form action="">
+      <div class="form-group row">
+        <label for="" class="col-6 col-form-label">Nombre:</label>
+        <input type="text" placeholder="Escribe tu nombre aquí" class="form-control col-6">
+      </div>
+      <div class="form-group">
+        <label for="">Correo</label>
+        <input type="mail" placeholder="Escribe tu mail aquí" class="form-control">
+      </div>
+		<div class="form-group">
+      <button type="submit" class="btn btn-warning"> Enviar</button>
+			  <button type="reset" class="btn btn-danger"> Reset</button>
+			</div>
+		</form>
+      </div>
+	   <div class="col sm-6 bg-dark"> </div>
+    
+  </div>
+</div>
+	
+	<hr>
+	
+	<!--TERCER FORMULARIO-->
+	<div class="container">
+  <div class="row">
+	  
+	  <form action="" class="form-inline flex-column flex-md-row ">
+	  
+	  <div class="form-group mx-2">   
+		  <label for="validation01" class="d-sm-none d-md-block">Nombre:</label>
+		  <input type="text" placeholder="Nombre" class="form-control is-valid" id="validation01"  required>
+		  <div class="valid-feedback">
+      ¡Correcto! El nombre es válido.
+    </div>
+		  <div class="invalid-feedback">
+      Por favor ingresa tu nombre.
+    </div>
+		  	</div>
+		  
+	  <div class="form-group mx-2">   
+		  <label for="validation02" class="">Apellido:</label>
+		  <input type="text" placeholder="Apellido" class="form-control is-invalid" id="validation02" required>
+		  <div class="invalid-feedback">
+      Por favor ingresa un apellido válido.
+    </div>
+		  
+		</div>
+	  
+	   <div class="form-group mx-2">   
+		<button type="submit" class="btn btn-success">Enviar</button>
+		  
+		</div>
+	  
+	  
+	  </form>
+	  
+	    </div>
+</div>
+	  
+	  
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	  <form class="needs-validation" novalidate>
+  <div class="form-group">
+    <label for="nombre">Nombre</label>
+    <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre" required>
+    <div class="valid-feedback">
+      ¡Perfecto! El nombre es válido.
+    </div>
+    <div class="invalid-feedback">
+      Por favor ingresa tu nombre.
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Correo electrónico</label>
+    <input type="email" class="form-control" id="email" placeholder="ejemplo@correo.com" required>
+    <div class="valid-feedback">
+      El correo tiene un formato correcto.
+    </div>
+    <div class="invalid-feedback">
+      Ingresa un correo válido.
+    </div>
+  </div>
+
+  <button class="btn btn-primary" type="submit">Enviar</button>
+</form>
+
+<script>
+// Script recomendado por Bootstrap para activar la validación
+(function() {
+  'use strict';
+  window.addEventListener('load', function() {
+    var forms = document.getElementsByClassName('needs-validation');
+    Array.prototype.filter.call(forms, function(form) {
+      form.addEventListener('submit', function(event) {
+        if (form.checkValidity() === false) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        form.classList.add('was-validated');
+      }, false);
+    });
+  }, false);
+})();
+</script>
+
+	  
+	  
+
+<!-- jQuery library --> 
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min
+.js"></script> 
+
+<!-- Popper JS --> 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/p
+opper.min.js"></script> 
+
+<!-- Latest compiled JavaScript --> 
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.
+min.js"></script>
+</body>
+</html>
